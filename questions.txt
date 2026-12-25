@@ -1,0 +1,11 @@
+
+What is Python?|Programming Language
+Who developed Python?|Guido van Rossum
+Which keyword is used to define a function?|def
+Which function is used to display output?|print
+Which symbol is used for comments?|#
+Which data type stores decimal values?|float
+Which keyword is used for decision making?|if
+Which loop is used to repeat statements?|for
+Which function calculates the length?|len
+What is the extension of Python files?|.py
